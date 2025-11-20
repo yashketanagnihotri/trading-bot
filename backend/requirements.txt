@@ -1,5 +1,5 @@
 fastapi
-uvicorn
+uvicorn[standard]
 growwapi
 pandas
 numpy
@@ -9,3 +9,7 @@ pydantic
 pydantic-settings
 email-validator
 requests
+newsapi-python==0.2.7
+feedparser==6.0.11
+textblob==0.18.0
+aiohttp==3.9.1

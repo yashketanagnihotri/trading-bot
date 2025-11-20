@@ -30,4 +30,9 @@ export const api = {
         const response = await fetch(`${API_BASE_URL}/stop`, { method: 'POST' });
         return response.json();
     },
+
+    async getNews() {
+        const response = await fetch(`${API_BASE_URL}/news`);
+        return response.json();
+    },
 };
