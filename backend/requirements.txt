@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+growwapi
+pandas
+numpy
+pandas-ta-classic
+python-dotenv
+pydantic
+pydantic-settings
+email-validator
+requests
